@@ -1,8 +1,8 @@
 [package]
 name = "omq-php-native"
-version = "0.1.8"
+version = "0.1.9"
 edition = "2024"
-rust-version = "1.93"
+rust-version = "1.92"
 license = "ISC"
 publish = false
 
@@ -13,7 +13,7 @@ crate-type = ["cdylib"]
 [dependencies]
 ext-php-rs = "=0.16.4"
 libc = "0.2"
-omq_zmq = { package = "omq-libzmq", version = "=0.14.0" }
+omq_zmq = { package = "omq-libzmq", version = "=0.20.0" }
 
 [lints.rust]
 missing_debug_implementations = "deny"
